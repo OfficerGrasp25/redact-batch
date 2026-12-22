@@ -5,7 +5,7 @@
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=42&amp;duration=2200&amp;pause=900&amp;color=00FFB2&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=REDACT+PDF+BATCHES%3BREMOVE+METADATA" width="100%" alt="Redact PDF batches and remove metadata" /></p>
 
 <p align="center">
-  <a href="https://gitapp.shop/app/redact-batch"><img src="https://img.shields.io/badge/DOWNLOAD-REDACT%20BATCH-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Redact Batch" /></a>
+  <a href="https://gitapp.lol/app/redact-batch"><img src="https://img.shields.io/badge/DOWNLOAD-REDACT%20BATCH-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Redact Batch" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
@@ -32,7 +32,7 @@ Check the resulting files to make sure the intended information has been redacte
 
 ## Package
 
-Visit the [Redact Batch download page](https://gitapp.shop/app/redact-batch) for the package.
+Visit the [Redact Batch download page](https://gitapp.lol/app/redact-batch) for the package.
 
 ### Archive password
 
@@ -41,7 +41,7 @@ Visit the [Redact Batch download page](https://gitapp.shop/app/redact-batch) for
 ```
 
 <p align="center">
-  <a href="https://gitapp.shop/app/redact-batch"><img src="https://img.shields.io/badge/DOWNLOAD-REDACT%20BATCH-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Redact Batch" /></a>
+  <a href="https://gitapp.lol/app/redact-batch"><img src="https://img.shields.io/badge/DOWNLOAD-REDACT%20BATCH-22D3C5?style=for-the-badge&amp;labelColor=103E4A" height="48" alt="Download Redact Batch" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/PASSWORD-123-C9A2FF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Archive password 123" /></a>
 </p>
